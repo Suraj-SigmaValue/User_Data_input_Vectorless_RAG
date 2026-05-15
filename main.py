@@ -43,7 +43,7 @@ def main():
         if not query:
             continue
 
-        answer = query_tree(query, tree, verbose=True)
+        answer, tracker = query_tree(query, tree, verbose=True)
         print(f"\n[SUCCESS] Answer:\n{answer}")
         print(f"\n{'-'*55}")
 

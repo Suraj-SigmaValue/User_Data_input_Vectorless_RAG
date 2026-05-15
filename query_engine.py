@@ -454,4 +454,4 @@ def query_tree(query: str, tree: dict, verbose: bool = True) -> str:
     # -- Token usage summary ---------------------------
     tracker.print_summary()
 
-    return answer
+    return answer, tracker
